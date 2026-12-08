@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Haseeb Abbas · Python & AI/ML Engineer"/>
+<img src="./assets/header-globe.svg" width="100%" alt="Haseeb Abbas · Python & AI/ML Engineer"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=700&color=7AA2F7&center=true&vCenter=true&width=700&lines=Building+RAG+pipelines+%26+multi-agent+systems;Speech-to-speech+voice+AI+(Whisper%2C+Deepgram);FastAPI+%2B+React+%2B+AWS+%E2%80%94+end+to+end;Turning+LLMs+into+real+products" alt="Typing SVG"/></a>
 
